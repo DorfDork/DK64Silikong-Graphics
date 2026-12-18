@@ -1,4 +1,5 @@
 # DK64 Silikong Graphics
+<img width="1318" height="782" alt="image" src="https://github.com/user-attachments/assets/fa2d1739-cd4f-4104-93c8-3f99784a93c4" />
 
 A mod which allows for custom model assets to replace vanilla models. 
 The `.nrm` from Releases will usually have the latest release mod.
@@ -34,3 +35,4 @@ mods_dir=C:\Users\you\AppData\Local\DK64Recompiled\mods
 - Sunny for the mod icon
 
 Special thanks to [RT64](https://github.com/rt64/rt64) and [DynOS](https://github.com/coop-deluxe/sm64coopdx) for help with model and texture loading. The build setup started from Ballaam's [All Kong Start](https://github.com/theballaam96/DK64AllKongStart).
+
