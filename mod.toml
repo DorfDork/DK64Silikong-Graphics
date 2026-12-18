@@ -1,0 +1,18 @@
+[manifest]
+
+id = "dk64_silikong_graphics"
+version = "0.1.0"
+display_name = "Silikong Graphics"
+description = "Replaces DK64 actor and prop models with custom ones exported from Blender."
+short_description = "Custom actor and prop models."
+authors = [ "DorfDork", "Spoon", "Andrat" ]
+game_id = "dk64"
+minimum_recomp_version = "1.0.0"
+
+[inputs]
+
+elf_path = "build/mod.elf"
+mod_filename = "dk64_silikong_graphics"
+func_reference_syms_file = "Dk64Syms/dump.toml"
+data_reference_syms_files = [ "Dk64Syms/data_dump.toml" ]
+additional_files = ["thumb.png"]

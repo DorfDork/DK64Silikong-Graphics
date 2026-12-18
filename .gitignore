@@ -1,0 +1,24 @@
+# Build outputs
+build/
+bin/
+tools/dynos/build/
+*.o
+*.d
+*.elf
+*.map
+*.nrm
+*.zip
+config.ini
+
+*.exe
+!RecompModTool.exe
+!tools/dynos/dynos.exe
+RecompModTool
+
+# Editors and OS files
+.vscode/
+.vs/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
